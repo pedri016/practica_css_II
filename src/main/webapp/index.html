@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>FITLIFE STUDIO</title>
+<link rel="stylesheet" type="text/css" href="./styles.css">
+</head>
+<body>
+<h1>CABECERA Y NAVEGACIÓN</h1>
+	<h2>FitLife Studio - Tu centro deportivo de confianza</h2>
+	<h3>Menú de navegación: <a href="direccionWeb">Inicio</a> <a href="direccionWeb">Instalaciones</a> <a href="direccionWeb">Horarios</a> <a href="direccionWeb">Inscripción</a> <a href="direccionWeb">Contactos</a> 
+	</h3>
+	
+<br>	
+
+<h1>INSTALACIONES</h1>
+<p>"Bienvenido a FitLine Studio
+	en FitLife Studio contamos con mas de 2000m2 dedicados a la salud y el rendimiento fisico.
+	Nuestras instalaciones incluyen zona de peso libre, salas de actividades colectivas y piscina
+	olimpica."</p>
+<h4>Recursos adicionales:</h4>
+<div class="recursos">
+<img src="OIP (2).jpg" alt="no es java" width="200px">	
+	<p>java no es sano</p>
+<video autoplay loop muted src="feliz-viernes-36.mp4" width="200px">
+   <p>es viernes y el cuerpo lo sabe</p>
+</video>
+<audio controls loop muted src="audio.mp3">
+   <p>ambiente insostenible</p>
+</audio>
+</div>
+
+<br>
+
+<h1>HORARIOS</h1>
+<table border>
+<caption>Horario de Clases Colectivas 2026</caption>
+<thead>
+   <tr> 
+   	  <th> Horarios </th>
+      <th> Lunes </th>
+      <th> Martes </th>
+      <th> Miercoles </th>
+      <th> Jueves </th>
+      <th> Viernes </th>
+   </tr>
+
+   <tr>
+     <td> 9:00 - 10:00 </td>
+     <td> Spinning </td>
+     <td> Pilates </td>
+     <td> Spinning </td>
+     <td> Pilates </td>
+     <td> Yoga </td>
+   </tr>
+   
+   <tr>
+     <td> 10:00 - 11:00 </td>
+     <td> CrossFit </td>
+     <td> BodyPump </td>
+     <td> CrossFit </td>
+     <td> BodyPump </td>
+     <td> Zumba </td>
+   </tr>
+   
+   <tr>
+   	 <td> 17:00 - 18:00 </td>
+   	 <td> Mantenimiento y Limpieza de Salas </td>
+   </tr>
+</thead>
+</table>
+<p>Atención: Los horarios pueden sufrir modificaciones en festivos</p> 
+
+<br>
+
+<h1>INSCRIPCIÓN</h1>
+<form action="https://www.tutorialesprogramacionya.com/htmlya/simulador/registrardatos.php" method="post">
+<fieldset>
+   <legend>Grupo 1: Datos personales</legend>
+   <label> Nombre completo <input type="text" name="nombre"></label>
+   <label> Correo Electronico <input type="email" name="correo"></label>
+   <label> Teléfono de contacto<input type="number" name="numero"></label>
+   <label> Fecha Nacimiento<input type="date" name="fecha"></label>
+</fieldset>
+<br>
+<fieldset>
+   <legend>Grupo 2: Configuración de la Cuota</legend>
+   <label> Sede preferida <input type="checkbox" name="nombre"></label>
+   <label> Tipo de tarifa <input type="radio" name="correo"></label>
+   <label> Hora preferida de entrenamiento <input type="number" name="hora preferida"></label>
+   <label> Observaciones medicas o fisicas <input type="text" name="nombre"></label>
+   <select name="Servicios Extra">
+   <option value="0" disabled selected>¿En qué clase estás?</option>
+   <option value="1">CMI </option>
+   <option value="2">CSI </option>
+   </select>
+</fieldset> 
+<button type="submit">Continuar</button>
+</form>  
+</body>
+</html>
